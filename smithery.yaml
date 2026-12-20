@@ -1,0 +1,15 @@
+# Smithery configuration file: https://smithery.ai/docs/config/smithery.yaml
+startCommand:
+  type: stdio
+  configSchema:
+    # No configuration needed - the Agent token is handled by the zut_connect
+    # tool at runtime, not by startup config.
+    type: object
+    properties: {}
+  commandFunction:
+    # Runs the already-published npm package directly via npx - no local
+    # build step needed here, since `npx zut-mcp-bridge` already works
+    # standalone (same as the Claude Desktop / Cursor setup in the README).
+    |-
+    (config) => ({ command: 'npx', args: ['-y', 'zut-mcp-bridge'] })
+  exampleConfig: {}
