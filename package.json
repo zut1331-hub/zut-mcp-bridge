@@ -1,0 +1,24 @@
+{
+  "name": "zut-mcp-bridge",
+  "version": "0.1.0",
+  "description": "Local stdio MCP bridge to ZUT's remote MCP server (https://zutonline.com/api/public/mcp) - for MCP clients that only support local/stdio servers, with automatic Agent token handling.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "zut-mcp-bridge": "./dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
